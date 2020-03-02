@@ -21,3 +21,8 @@ To recover your pet's hunger, `feed` it.
 _This only applies to CMD-PET v1.1.0 and above._
 
 If you have decided you no longer want your pet, you can `transfer` it. However, please do note transferred pets cannot be restored.
+
+### Going back to this manual
+_This only applies to CMD-PET v1.2.0 and above._
+
+If you ever want to come back to this manual, you can use the `manual` command to be sent here.
