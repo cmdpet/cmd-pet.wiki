@@ -1,6 +1,7 @@
-# Taking care of your Terminal pet
-Welcome to the home of the CMD-pet wiki!
-[more text here, maybe?]
+# Taking care of your very own CMD-PET
+Welcome to the manual for your CMD-PET!
+Here, you can learn about your CMD-PET and how to care for it.
+
 ## The Basics
 _Just got your pet from the pet shop? Here are some basic tips and tricks that apply to all animals!_
 
