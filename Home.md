@@ -4,19 +4,19 @@ Welcome to the home of the CMD-pet wiki!
 ## The Basics
 _Just got your pet from the pet shop? Here are some basic tips and tricks that apply to all animals!_
 
-```<( o  o )> This is your pet.```
+`<( o  o )> This is your pet.`
 
 ### Basic needs
 
-Your pet needs food, sleep and attention. By using the command ```stats``` , you can see what your pet needs right now.
-```Happy```
+Your pet needs food, sleep and attention. By using the command `stats` , you can see what your pet needs right now.
 
-To recover happiness, ```pet``` your pet. It will do a little dance for you.
+#### Happiness
+To recover happiness, `pet` your pet. It will do a little dance for you.
 
+#### Hunger
+To recover your pet's hunger, `feed` it.
 
-```Hunger```
+### Transferring your pet
+_This only applies to CMD-PET v1.1.0 and above._
 
-To recover your pet's hunger, ```feed``` it.
-
-
-```
+If you have decided you no longer want your pet, you can `transfer` it. However, please do note transferred pets cannot be restored.
