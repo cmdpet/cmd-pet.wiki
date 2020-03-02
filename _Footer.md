@@ -1,1 +1,1 @@
-CMD-PET Manual
+CMD-PET Manual by VukAnd and hellogoose
