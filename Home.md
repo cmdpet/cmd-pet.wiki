@@ -18,6 +18,10 @@ To recover happiness, `pet` your pet. It will do a little dance for you.
 #### Hunger
 To recover your pet's hunger, `feed` it.
 
+#### Feeding your pet different kinds of food
+_This only applies to CMD-PET v1.3.0 and above._
+You can type `feed snack` to give your pet a snack, to which it will be happy.
+
 ### Transferring your pet
 _This only applies to CMD-PET v1.1.0 and above._
 
