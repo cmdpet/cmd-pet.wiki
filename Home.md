@@ -2,7 +2,7 @@
 Welcome to the manual for your CMD-PET!
 Here, you can learn about your CMD-PET and how to care for it.
 You can also join the [CMD-PET Discord](https://invite.gg/cmdpet).
-The changelog for your CMD-PET can be found on the [Changelog page)(https://github.com/cmdpet/cmd-pet/wiki/Changelog).
+The changelog for your CMD-PET can be found on the [Changelog page](https://github.com/cmdpet/cmd-pet/wiki/Changelog).
 
 ## The Basics
 _Just got your pet from the pet shop? Here are some basic tips and tricks that apply to all animals!_
