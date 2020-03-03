@@ -25,12 +25,13 @@ _This only applies to CMD-PET v1.1.0 and above._
 
 If you have decided you no longer want your pet, you can `transfer` it. However, please do note transferred pets cannot be restored.
 
-### Feeding your pet different kinds of food
-_This only applies to CMD-PET v1.3.0 and above._
-
-You can type `feed snack` to give your pet a snack, to which it will be happy.
-
 ### Going back to this manual
 _This only applies to CMD-PET v1.2.0 and above._
 
 If you ever want to come back to this manual, you can use the `manual` command to be sent here.
+
+### Feeding your pet different kinds of food
+_This only applies to CMD-PET v1.3.0 and above._
+
+You can type `feed snack` to give your pet a snack, to which it will increase its happiness.
+
